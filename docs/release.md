@@ -1,10 +1,15 @@
 # APK va doʻkonlar
 
 ```bash
-flutter build apk --release --target-platform android-arm64
+flutter build apk --release --split-per-abi
 ```
 
-Natija: `build/app/outputs/flutter-apk/app-release.apk`.
+Natija: `build/app/outputs/flutter-apk/` ichida. Deyarli hamma telefonga `app-arm64-v8a-release.apk` toʻgʻri
+keladi, eski 32-bitli telefonlarga `app-armeabi-v7a-release.apk`.
+
+`--split-per-abi` ni tashlab ketmang: usiz versiya raqami kichikroq chiqadi va telefon yangi APK ni
+eskisining ustiga oʻrnatmaydi. Har yangi versiyada `pubspec.yaml` dagi `version` ning `+` dan keyingi
+raqamini oshiring.
 
 Hozirgi yigʻma **sinov imzosi** bilan imzolanadi, Play Market uni qabul qilmaydi. Doʻkon uchun:
 
