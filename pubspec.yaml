@@ -1,0 +1,47 @@
+name: joha
+description: "JohaBank mobil ilovasi: kartalar, o'tkazmalar, to'lovlar va moliyaviy xizmatlar."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.12.2
+  crypto: ^3.0.8
+  flutter_secure_storage: ^11.2.0
+  intl: ^0.20.3
+  local_auth: ^3.0.4
+  local_auth_android: ^2.4.0
+  material_ui: ^1.1.0
+  mobile_scanner: ^7.5.1
+  provider: ^6.1.6
+  qr_flutter: ^4.1.0
+  share_plus: ^13.3.1
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Onest
+      fonts:
+        - asset: assets/fonts/Onest-400.ttf
+        - asset: assets/fonts/Onest-500.ttf
+          weight: 500
+        - asset: assets/fonts/Onest-600.ttf
+          weight: 600
+        - asset: assets/fonts/Onest-700.ttf
+          weight: 700
+    - family: Unbounded
+      fonts:
+        - asset: assets/fonts/Unbounded-500.ttf
+          weight: 500
+        - asset: assets/fonts/Unbounded-600.ttf
+          weight: 600
